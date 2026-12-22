@@ -28,11 +28,15 @@ No build step, no `npm install`. Just open the file directly: double-click it, o
 
 ```
 Home          → intro, tagline, blinking cursor, and a stats strip
-Projects      → 6 cards: Danger Maze, Food Collector, File Organizer,
-                Julia Chatbot, Quiz Web App, TCP Access Control
+Projects      → 7 cards: Danger Maze, Food Collector, File Organizer,
+                Julia Chatbot, Quiz Web App, TCP Access Control,
+                Presentation Hub (built with AI)
 Skills        → grid of core skills
-Certificates  → IELTS, Game Code Arena Hackathon, Python Pro
-Experience    → Hercules Group MA, MindCraft
+Certificates  → IELTS, Game Code Arena Hackathon, Python Pro (1st and 2nd year),
+                Audio-Visual Workshop
+Experience    → Hercules Group MA (2 roles), MindCraft
+Education     → CMC Tangier, Baccalaureate
+Languages     → Arabic, English, French, Dutch
 Contact       → GitHub, LinkedIn, Email: one click away
 ```
 
