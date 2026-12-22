@@ -1,6 +1,6 @@
 # 🖥️ Ibrahim MEJJADI: Portfolio
 
-A dark, terminal-themed personal portfolio built with vanilla HTML, CSS, and JavaScript — no frameworks, no build tools, just raw code and a gold-on-black aesthetic that matches the "student turning into engineer" story.
+A dark, terminal-themed personal portfolio built with vanilla HTML, CSS, and JavaScript: no frameworks, no build tools, just raw code and a gold-on-black aesthetic that matches the "student turning into engineer" story.
 
 ---
 
@@ -18,22 +18,25 @@ No download, no setup, it's live.
 ```bash
 git clone https://github.com/ibrahimmejjadi/ibrahimmejjadi.github.io.git
 cd ibrahimmejjadi.github.io
-open index.html
+start index.html        # Windows (macOS: open, Linux: xdg-open)
 ```
-No build step, no `npm install`. Just open the file directly — double-click it, or use the VS Code "Live Server" extension for auto-reload while editing.
+No build step, no `npm install`. Just open the file directly: double-click it, or use the VS Code "Live Server" extension for auto-reload while editing.
 
 ---
 
 ## 🧭 Sections
 
 ```
-Home        → intro, tagline, live blinking cursor animation
-Projects    → 4 cards: Danger Maze, Food Collector, File Organizer, Julia Chatbot
-Skills      → grid of core competencies
-Contact     → GitHub, LinkedIn, Email — one click away
+Home          → intro, tagline, blinking cursor, and a stats strip
+Projects      → 6 cards: Danger Maze, Food Collector, File Organizer,
+                Julia Chatbot, Quiz Web App, TCP Access Control
+Skills        → grid of core skills
+Certificates  → IELTS, Game Code Arena Hackathon, Python Pro
+Experience    → Hercules Group MA, MindCraft
+Contact       → GitHub, LinkedIn, Email: one click away
 ```
 
-Navigation is sticky at the top and smooth-scrolls to each section — click `PROJECTS` in the nav bar and watch the page glide down instead of jump.
+Navigation is sticky at the top and smooth-scrolls to its sections: click `PROJECTS` in the nav bar and watch the page glide down instead of jump.
 
 ---
 
@@ -42,9 +45,9 @@ Navigation is sticky at the top and smooth-scrolls to each section — click `PR
 | Element | Value | Why |
 |---|---|---|
 | Background | `#080810` | Near-black, easier on the eyes than pure black, keeps the gold accent readable |
-| Accent | `#c9a84c` | Gold — used sparingly (tag lines, borders, hover states) so it stays an *accent*, not a dominant color |
+| Accent | `#c9a84c` | Gold, used sparingly (tag lines, borders, hover states) so it stays an *accent*, not a dominant color |
 | Font | `Courier New` (monospace) | Reinforces the "terminal / infrastructure student" identity |
-| Animations | `fadeUp`, `blink`, `slideIn` | Subtle entrance motion — sections fade up on load, the cursor blinks like a real terminal, the divider line draws itself in |
+| Animations | `fadeUp`, `blink`, `slideIn` | Subtle entrance motion: sections fade up on load, the cursor blinks like a real terminal, the divider line draws itself in |
 
 ---
 
@@ -52,13 +55,13 @@ Navigation is sticky at the top and smooth-scrolls to each section — click `PR
 
 - HTML5: semantic structure
 - CSS3: Grid layout for project/skill cards, custom `@keyframes` animations, no framework
-- Vanilla JavaScript: nav-to-section smooth scrolling via `scrollIntoView()`
+- Vanilla JavaScript: a canvas grid in the background that lights up around the cursor, and smooth scrolling via `scrollIntoView()`
 - Font Awesome: icon set for GitHub / LinkedIn / Email contact links
 
 ---
 
 ## 👤 Author
 
-**Ibrahim Mejjadi**: Digital Infrastructure Student, CMC Tangier
+**Ibrahim Mejjadi**: Systems & Networks Student, CMC Tangier
 🔗 LinkedIn: [linkedin.com/in/ibrahimmejjadi](https://linkedin.com/in/ibrahimmejjadi)
 📧 Email: ibrahim.mejjadi@gmail.com
