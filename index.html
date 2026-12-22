@@ -10,8 +10,8 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     
-    <meta name="description" content="Ibrahim MEJJADI - Digital Infrastructure CMC Student, Python Developer, Pygame Developer and Network Engineering enthusiast.">
-    <meta name="keywords" content="Ibrahim MEJJADI, Python Developer, Pygame, Network Engineering, Portfolio">
+    <meta name="description" content="Ibrahim MEJJADI - Systems and Networks student at CMC Tangier. Networking, virtualization and Python projects.">
+    <meta name="keywords" content="Ibrahim MEJJADI, Systems and Networks, Network Security, Python, Pygame, Portfolio">
     <meta name="author" content="Ibrahim MEJJADI">
     <meta name="robots" content="index, follow">
 
@@ -37,10 +37,10 @@
     </nav>
 
     <div class="Hero" id="home">
-      <p class="Hero_tag_line">// DIGITAL INFRASTRUCTURE STUDENT</p>
+      <p class="Hero_tag_line">// SYSTEMS AND NETWORKS STUDENT</p>
       <h1 class="Hero_title">IBRAHIM <br><span class="Hero_title_gold">MEJJADI</span><span class="cursor_bar"></span></h1>
       <p class="Hero_main_speacialities">Python · Cybersecurity · Network Infrastructure</p>
-      <p class="Hero_bio">Building real projects from scratch. Just Python, logic,
+      <p class="Hero_bio">Real projects in Python, networking and virtualization,
           and a passion for making things that actually work.</p>
       <div class="Hero_buttons">
           <button onclick="document.querySelector('.Projects').scrollIntoView({behavior:'smooth'})" class="Hero_button_on">VIEW PROJECTS</button>
@@ -81,7 +81,7 @@
           <p class="Description_texts">2D maze game. Dragons, cannons,
             laser gates and full animation
               system built from scratch.</p>
-              <a href="https://github.com/ibrahimmejjadi/Mase_game" target="_blank"><button class="Projects_code_button">VIEW CODE</button></a>   
+              <a href="https://github.com/ibrahimmejjadi/Danger_Maze_Game" target="_blank"><button class="Projects_code_button">VIEW CODE</button></a>   
                
         </div>
 
@@ -89,9 +89,9 @@
           <p class="Project_tools">Hackathon · 2hrs</p>
           <h4 class="Project_title">FOOD COLLECTOR</h4>
           <p class="Description_texts">Built in 2 hours at Algorithmics hackathon.
-            No AI used. Enemy chase system, score, levels.</p>
+            No AI used. Enemy chase system, score and health.</p>
             <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-            <a href="https://github.com/ibrahimmejjadi/Pygame_Chaser_Game" target="_blank"><button class="Projects_code_button">VIEW CODE</button></a>
+            <a href="https://github.com/ibrahimmejjadi/Food_Collector" target="_blank"><button class="Projects_code_button">VIEW CODE</button></a>
             <a href="https://youtu.be/0GLTzGYctTw" target="_blank"><button class="Projects_code_button">WATCH DEMO</button></a>  
           </div>
         </div>
@@ -119,20 +119,31 @@
           <p class="Project_tools">Flask · SQLite · Role-Based Auth</p>
           <h4 class="Project_title">QUIZ WEB APP</h4>
           <p class="Description_texts">Role-based quiz platform. Students attempt
-            once, teachers manage questions, admins control everything. Built with Flask, SQLite, and Jinja2.</p>
+            once, teachers follow the results, admins manage users. Built with Flask, SQLite, and Jinja2.</p>
             <a href="https://github.com/ibrahimmejjadi/Quiz_Web_App" target="_blank"><button class="Projects_code_button">VIEW CODE</button></a>
         </div>
 
         <div class="Projects_boxes">
           <p class="Project_tools">Proxmox · Python · TCP · Alpine Linux · Part 1</p>
           <h4 class="Project_title">TCP ACCESS CONTROL</h4>
-          <p class="Description_texts">TCP server on Proxmox controls network
-            access across 13 Alpine Linux VMs. Python socket checks a user database and returns YES or NO. Auto-starts on boot via OpenRC.</p>
+          <p class="Description_texts">TCP server in a Proxmox lab of 13 Alpine
+            Linux VMs. A Python socket checks a user database and answers access requests with YES or NO. Auto-starts on boot via OpenRC.</p>
             <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
             <a href="https://github.com/ibrahimmejjadi/proxmox-tcp-access-control" target="_blank"><button class="Projects_code_button">VIEW CODE</button></a>
             <a href="https://youtu.be/dC9JOtZYFDo" target="_blank"><button class="Projects_code_button">WATCH DEMO</button></a>        
           </div>
+        </div>
+
+        <div class="Projects_boxes" style="grid-column: 1 / -1;">
+          <p class="Project_tools">Built with AI (Claude) · 2026</p>
+          <h4 class="Project_title">PRESENTATION HUB</h4>
+          <p class="Description_texts">Offline presentation app with live 3D objects in the slides.
+            All the code was written by Claude (AI). I chose the features and design, and tested the results.</p>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="https://github.com/ibrahimmejjadi/presentation-hub" target="_blank"><button class="Projects_code_button">VIEW CODE</button></a>
+            <a href="https://ibrahimmejjadi.github.io/presentation-hub/" target="_blank"><button class="Projects_code_button">OPEN APP</button></a>
           </div>
+        </div>
 
       </div>  
     </div>
@@ -203,9 +214,9 @@
       </div>
       <div class="exp_entry">
         <div class="exp_company">Hercules Group MA</div>
-        <div class="exp_role">IT & Automation Support</div>
+        <div class="exp_role">IT Support and Security</div>
         <div class="exp_date">Aug 2026-Present</div>
-        <div class="exp_description">Internal IT point of contact, building and automating systems to streamline hospitality operations.</div>
+        <div class="exp_description">First point of contact for bugs and security issues on Hercules OS, a modular PMS, CRM and ERP platform: reproducing the problem, getting it fixed and confirming the fix.</div>
       </div>
 
       <div class="exp_entry">
