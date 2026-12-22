@@ -12,7 +12,7 @@ https://ibrahimmejjadi.github.io/
 ```
 [🚀 **Open the portfolio**](https://ibrahimmejjadi.github.io/)
 
-No download, no setup — it's live.
+No download, no setup, it's live.
 
 **Option 2: Run it locally:**
 ```bash
