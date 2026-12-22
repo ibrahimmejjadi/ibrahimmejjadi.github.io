@@ -10,6 +10,8 @@ A dark, terminal-themed personal portfolio built with vanilla HTML, CSS, and Jav
 ```
 https://ibrahimmejjadi.github.io/
 ```
+[🚀 **Open the portfolio**](https://ibrahimmejjadi.github.io/)
+
 No download, no setup — it's live.
 
 **Option 2: Run it locally:**
